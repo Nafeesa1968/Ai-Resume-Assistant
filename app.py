@@ -103,8 +103,8 @@ st.markdown(
 MAX_CHARS = 12000  # keep prompts within a safe size
 
 MODELS = {
-    "Llama 3.3 70B (best quality)": "llama-3.3-70b-versatile",
-    "Llama 3.1 8B (fastest)": "llama-3.1-8b-instant",
+    "GPT OSS 120B (best quality)": "openai/gpt-oss-120b",
+    "GPT OSS 20B (fastest)": "openai/gpt-oss-20b",
 }
 
 
